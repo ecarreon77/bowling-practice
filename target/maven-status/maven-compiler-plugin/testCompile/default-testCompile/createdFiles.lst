@@ -1,0 +1,5 @@
+com\example\bowling\controller\GameControllerIntegrationTest.class
+com\example\bowling\service\GameServiceTest.class
+com\example\bowling\controller\GameControllerContractTest.class
+com\example\bowling\model\GameScoringTest.class
+com\example\bowling\controller\GameControllerWebMvcTest.class
